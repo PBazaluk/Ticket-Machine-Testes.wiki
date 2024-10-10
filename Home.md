@@ -104,7 +104,7 @@ de papel-moeda. |
 | 1. O Cliente solicita devolução do saldo restante como troco.
 |                                                        | 2. O Sistema verifica o saldo e devolve a quantidade do saldo em notas de papel-moeda.                      
 |                                                        | 3. O Sistema zera o valor do saldo.
-|                                                        | 3. O sistema informa o saldo atual. Caso de Uso é encerrado.                                                          |
+|                                                        | 4. O sistema informa o saldo atual. Caso de Uso é encerrado.                                                          |
                                                                                                      
 ## 2. Projeto Orientado a Objetos
 
