@@ -37,7 +37,7 @@ As estações de trem frequentemente fornecem máquinas de vender bilhetes que i
 |--------------------------------------------------------|------------------------------------------------------------------------------------------------------------|
 | 1. O Cliente insere uma nota de papel-moeda. 
 |                                                        | 2. O Sistema mostra uma mensagem informando para o Cliente aguardar alguns instantes.                      
-|                                                        | 3. O Sistema valida a nota de papel-moeda inserida.                                                         |
+|                                                        | 3. O Sistema valida a nota de papel-moeda inserida (Valores aceitos: 2, 5, 10, 20, 50, 100).                                                         |
 |                                                        | 4. O Sistema adiciona o valor ao saldo disponível.                                                          |
 |                                                        | 5. O Sistema informa que a nota de papel-moeda foi aceita.                                                  |
 |                                                        | 6. O Sistema informa o saldo atual. Caso de Uso é encerrado.                                                |
