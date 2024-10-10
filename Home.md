@@ -70,7 +70,7 @@ As estações de trem frequentemente fornecem máquinas de vender bilhetes que i
 | **Ações do Ator**                                      | **Ações do Sistema**                                                                                       |
 |--------------------------------------------------------|------------------------------------------------------------------------------------------------------------|
 | 1. O Cliente solicita a impressão do bilhete de transporte.
-|                                                        | 2. O Sistema verifica o saldo e emite o bilhete.                      
+|                                                        | 2. O Sistema verifica o saldo, emite o bilhete e desconta o valor do bilhete no saldo.                      
 |                                                        | 3. O Sistema informa o saldo atual. Caso de uso é encerrado.                                                         |
 
 
